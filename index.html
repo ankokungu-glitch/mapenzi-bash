@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mitchell Mapenzi | Birthday Surprise</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PASSWORD SCREEN -->
+  <section id="password-screen">
+    <div class="password-box">
+      <h1>A little secret before the magic begins…</h1>
+      <input type="password" id="passwordInput" placeholder="Enter the secret" />
+      <button onclick="checkPassword()">Unlock</button>
+      <p id="error-msg"></p>
+    </div>
+  </section>
+
+  <!-- WELCOME SCREEN -->
+  <section id="welcome-screen">
+    <h1>Welcome Beautiful Mitchelle ✨<br>Your 20th Chapter Begins Here 💜</h1>
+  </section>
+
+  <!-- MAIN WEBSITE -->
+  <main id="main-site">
+
+    <header>
+      <h1>Happy 20th Birthday, Mitchell 💜</h1>
+      <p>21st February</p>
+    </header>
+
+    <!-- CALENDAR -->
+    <section class="calendar">
+      <h2>February</h2>
+      <div class="calendar-grid">
+        <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span>
+        <span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+        <span>15</span><span>16</span><span>17</span><span>18</span><span>19</span><span>20</span>
+        <span class="birthday">21 💖</span>
+        <span>22</span><span>23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span>
+      </div>
+    </section>
+
+    <!-- TEMPLATES -->
+    <section class="templates">
+
+      <button onclick="openModal('gallery')">💖Mapenzi’s Moment</button>
+      <button onclick="openModal('music')">🎵Music For You</button>
+      <button onclick="openModal('message')">💌A Message For You</button>
+
+    </section>
+
+  </main>
+
+  <!-- GALLERY MODAL -->
+  <div class="modal" id="gallery">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('gallery')">&times;</span>
+      <h2>Mapenzi's Beautiful Moments 💜</h2>
+      <div class="gallery">
+        <img src="mitchelle.jpg" alt="Mitchelle smiling" />
+      </div>
+      <p style="margin-top:15px;">(Enjoy the memories 💜)</p>
+    </div>
+  </div>
+
+  <!-- MUSIC MODAL -->
+  <div class="modal" id="music">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal('music')">&times;</span>
+      <h2>This Song Should Remind You You're The Finest😊🎶</h2>
+      <div class="video-wrapper">
+        <!-- Replace the embed URL anytime -->
+      <iframe width="725" height="512" src="https://www.youtube.com/embed/ty2advRiWJM?list=RDty2advRiWJM" title="P Square - No One Like You [Official Video]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <p style="margin-top:15px;">Remember no one like you girl😊💜</p>
+    </div>
+  </div>
+
+  <!-- MESSAGE MODAL -->
+  <div class="modal" id="message">
+    <div class="modal-content message-style">
+      <span class="close" onclick="closeModal('message')">&times;</span>
+      <h2>You kimtu😂hey👋💜,</h2>
+      <p>
+      Happy 20th Birthday, heri ya kuzaliwa Mitchelle... 💜  
+      Najua hukuwa una expect this😂but anyways the rest aside leo ni siku yako  
+      and I'm happy for you having make it this far despite challenges za life kila siku  
+      na i like how umeikeep it real na umeprove that no matter what shit happens you still 
+      stay strong, confident and courageous that's why you're celebrated today girl!  
+      So as you step into your twenties, may your dreams grow bigger,  
+      your confidence shine brighter, and your happiness multiply endlessly.  
+      May your 20s be filled with success, laughter, adventure and endless happiness.
+      
+      You deserve love that feels magical, joy that feels endless,  
+      and memories that sparkle forever. 
+      Keep shining and never stop being amazing.<br><br>
+      Happy 20th Birthday Queen✨💜<br><br>
+      From Kung'u✌️
+      </p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
